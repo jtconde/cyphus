@@ -3777,7 +3777,7 @@ ul {
     justify-content: center;
     background-color: rgb(243, 243, 243);
     box-shadow: 0px 1px 0px 0px rgb(227, 227, 227, .100);
-    padding: 26px 40px 25px;
+    padding: 16px 30px 15px;
     border-bottom: 1px solid var(--thm-clr-extra);
     transition: all 500ms ease;
     z-index: 1;
@@ -3821,12 +3821,12 @@ ul {
 }
 
 .three-icon__icon span {
-    font-size: 70px;
+    font-size: 40px;
     color: var(--thm-primary);
 }
 
 .three-icon__text {
-    margin-left: 24px;
+    margin-left: 16px;
 }
 
 .three-icon__tagline {
@@ -3835,9 +3835,9 @@ ul {
 }
 
 .three-icon__title {
-    font-size: 24px;
+    font-size: 17px;
     font-weight: 700;
-    line-height: 37px;
+    line-height: 24px;
 }
 
 .three-icon__single-1 {}
@@ -4117,7 +4117,7 @@ ul {
 .welcome-two__right {
     position: relative;
     display: block;
-    margin-right: 70px;
+    margin-right: 0;
 }
 
 .welcome-two__right-img-box {
@@ -4835,7 +4835,8 @@ ul {
 .call {
     position: relative;
     display: block;
-    margin-top: -120px;
+    margin-top: -64px;
+    margin-bottom: 70px;
     z-index: 1;
 }
 
@@ -4877,6 +4878,7 @@ ul {
 
 .call__content {
     position: relative;
+    flex: 1;
     background-color: rgb(255, 255, 255);
     box-shadow: 0px 10px 60px 0px rgb(0, 0, 0, .05);
     border: 1px solid var(--thm-clr-extra);
@@ -4925,7 +4927,7 @@ ul {
 .google-map {
     position: relative;
     display: block;
-    margin-top: -30px;
+    margin-top: 0;
 }
 
 .google-map__one {
