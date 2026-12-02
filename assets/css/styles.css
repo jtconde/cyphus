@@ -594,9 +594,7 @@ ul {
     color: var(--thm-black);
 }
 
-.main-menu .main-menu__list>li.current>a::before,
 .main-menu .main-menu__list>li:hover>a::before,
-.stricky-header .main-menu__list>li.current>a::before,
 .stricky-header .main-menu__list>li:hover>a::before {
     transform: scale(1) translateY(-50%);
 }
@@ -3776,10 +3774,10 @@ ul {
     position: relative;
     display: flex;
     align-items: center;
+    justify-content: center;
     background-color: rgb(243, 243, 243);
     box-shadow: 0px 1px 0px 0px rgb(227, 227, 227, .100);
-    padding: 48px 150px 47px;
-    padding-right: 70px;
+    padding: 26px 40px 25px;
     border-bottom: 1px solid var(--thm-clr-extra);
     transition: all 500ms ease;
     z-index: 1;
@@ -3828,7 +3826,7 @@ ul {
 }
 
 .three-icon__text {
-    margin-left: 30px;
+    margin-left: 24px;
 }
 
 .three-icon__tagline {
@@ -4639,9 +4637,9 @@ ul {
 .counters-one {
     position: relative;
     display: block;
-    padding: 230px 0 86px;
-    margin-top: -190px;
-    margin-bottom: 65px;
+    padding: 195px 0 55px;
+    margin-top: -165px;
+    margin-bottom: 40px;
 }
 
 .counters-one-bg {
@@ -4681,7 +4679,7 @@ ul {
     display: inline-block;
     max-width: 289px;
     width: 100%;
-    margin-bottom: 30px;
+    margin-bottom: 18px;
     padding-left: 130px;
 }
 
@@ -4727,8 +4725,8 @@ ul {
 
 .counter-one__icon {
     position: relative;
-    height: 100px;
-    width: 100px;
+    height: 74px;
+    width: 74px;
     color: var(--thm-base);
     display: flex;
     align-items: center;
@@ -4755,9 +4753,9 @@ ul {
 .counter-one__icon span {
     position: relative;
     display: inline-block;
-    font-size: 65px;
+    font-size: 42px;
     color: var(--thm-base);
-    line-height: 65px;
+    line-height: 42px;
     transition: transform 500ms linear;
     transform: scale(1);
 }
@@ -4767,20 +4765,20 @@ ul {
 }
 
 .counter-one__single h3 {
-    font-size: 50px;
+    font-size: 36px;
     color: var(--thm-base);
     font-weight: 400;
-    line-height: 45px !important;
-    margin-top: 24px;
+    line-height: 34px !important;
+    margin-top: 14px;
     margin-bottom: 6px;
     font-family: var(--thm-font) !important;
 }
 
 .counter-one__text {
-    font-size: 18px;
+    font-size: 15px;
     font-weight: 500;
     margin: 0;
-    line-height: 28px;
+    line-height: 22px;
     color: var(--thm-base);
 }
 

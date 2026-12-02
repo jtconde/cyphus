@@ -75,7 +75,7 @@
     }
 
     .three-icon__single {
-        padding: 48px 28px 47px;
+        padding: 26px 28px 25px;
     }
 
 
@@ -302,7 +302,7 @@
     }
 
     .three-icon__single {
-        padding: 48px 0px 47px;
+        padding: 26px 0px 25px;
         justify-content: center;
     }
 
@@ -575,7 +575,7 @@
     }
 
     .three-icon__single {
-        padding: 48px 0px 47px;
+        padding: 26px 0px 25px;
         justify-content: center;
     }
 
@@ -876,7 +876,7 @@
 @media only screen and (min-width: 1401px) and (max-width: 1750px) {
 
     .three-icon__single {
-        padding: 48px 50px 47px;
+        padding: 26px 50px 25px;
         padding-right: 30px;
     }
 
@@ -889,7 +889,7 @@
 
 @media only screen and (min-width: 1200px) and (max-width: 1400px) {
     .three-icon__single {
-        padding: 48px 40px 47px;
+        padding: 26px 40px 25px;
         padding-right: 30px;
     }
 
