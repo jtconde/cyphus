@@ -3861,6 +3861,10 @@ ul {
     padding: 120px 0 107px;
 }
 
+.welcome-two .row {
+    align-items: center;
+}
+
 .welcome-two__left {
     position: relative;
     display: block;
@@ -4164,9 +4168,6 @@ ul {
 
 .welcome-two__right-img img {
     width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    object-position: center;
 }
 
 .welcome-two__trusted {
