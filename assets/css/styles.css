@@ -2049,7 +2049,9 @@ ul {
 
 .services-one__single {
     position: relative;
-    display: block;
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 30px);
     margin-bottom: 30px;
 }
 
@@ -2125,7 +2127,9 @@ ul {
 
 .services-one__content {
     position: relative;
-    display: block;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
     border: 1px solid var(--thm-clr-extra);
     background-color: var(--thm-base);
     padding: 32px 40px 23px;
@@ -2159,7 +2163,10 @@ ul {
     padding-bottom: 18px;
 }
 
-.services-one__arrow {}
+.services-one__arrow {
+    margin-top: auto;
+    padding-top: 15px;
+}
 
 .services-one__arrow a {
     font-size: 20px;
